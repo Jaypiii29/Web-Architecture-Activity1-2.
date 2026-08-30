@@ -1,0 +1,114 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Architecture</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Architecture & HTML5</h1>
+
+        <nav>
+            <a href="#architecture">Architecture</a>
+            <a href="#multimedia">Multimedia</a>
+            <a href="#form">Form</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="architecture">
+            <h2>Web Architecture Concept</h2>
+
+            <article>
+                <h3>Client-Server Model</h3>
+                <p>
+                    The client (your browser) sends a request
+                    and the server return the web pages response.
+                </p>
+            </article>
+
+            <article>
+                <h3>DNS (Domain Name System)</h3>
+                <p>
+                    Translates human-friendly domain names (like example.com) intro numeric IP addresses.
+                </p>
+            </article>
+
+            <article>
+                <h3>HTTP and HTTPS</h3>
+                <p>
+                    HTTP sends data in plain text, while HTTPS encrypts data securely using SSL/TLS.
+                    
+                </p>
+            </article>
+        </section>
+
+
+        <section id="multimedia">
+            <h2>HTML5 Multimedia</h2>
+
+            <h3>Audio</h3>
+
+            <audio controls>
+                <source
+                    src="https://www.w3schools.com/html/horse.mp3"
+                    type="audio/mpeg">
+            </audio>
+
+            <h3>Video</h3>
+
+            <video width="500" controls>
+                <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4">
+            </video>
+        </section>
+
+
+        <section id="form">
+            <h2>HTML5 Form & Validation</h2>
+
+            <form>
+
+                <label>Full Name (Required):</label>
+                <input type="text" required>
+
+                <label>Email Address (Native Validation):</label>
+                <input type="Email" required>
+
+                <label>Which protocol uses encryption?</label>
+
+                <select required>
+                    <option value="">--Select option--</option>
+                    <option>HTTP</option>
+                    <option>HTTPS</option>
+                    <option>FTP</option>
+                    <option>DNS</option>
+                </select>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Web Architecture & HTML5 Activity</p>
+    </footer>
+
+</body>
+
+</html>
+
+
+
+    
